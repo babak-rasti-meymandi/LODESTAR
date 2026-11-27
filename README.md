@@ -72,6 +72,7 @@ The repository uses numbered Markdown documents to make the research sequence an
 | File | Description | Status |
 |---|---|---|
 | [001-project-status.md](001-project-status.md) | Initial project definition, decisions made, preliminary architecture, open questions, and next research steps | Initial baseline |
+| [002-literature-review.md](002-literature-review.md) | Literature review protocol, search strategy, eligibility criteria, extraction plan, and comparative framework | Review protocol v0.1 |
 
 Additional documents will be added as the research progresses. The numbering is intended to provide a stable reading and reference order; it does not imply that every numbered document is final.
 
