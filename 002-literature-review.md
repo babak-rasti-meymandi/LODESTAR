@@ -574,6 +574,7 @@ VoI ارزش تصمیمی اطلاعات جدید را بررسی می‌کند 
 14. Stirling, A. (2008). *Science, precaution, and the politics of technological risk*. Annals of the New York Academy of Sciences, 1128, 95–110. https://doi.org/10.1196/annals.1399.011
 
 15. Walker, W. E., et al. (2013). *Dealing with Uncertainties in Fresh Water Supply: Experiences in the Netherlands*. Water Resources Management. https://doi.org/10.1007/s11269-015-1198-1
+16. (2026). *A review of tools and resources to support Decision-Making Under Deep Uncertainty*. Environmental Modelling & Software, 198, 106900. https://doi.org/10.1016/j.envsoft.2026.106900
 
 **کنترل کتاب‌شناختی:** اطلاعات جلد، شماره، صفحات، نام کامل نویسندگان و DOI برخی رکوردها باید پیش از انتشار گزارش نهایی با صفحه ناشر یا پایگاه کتاب‌شناختی تطبیق داده شود. وجود یک رکورد در این فهرست به معنای تأیید کیفیت یا ورود قطعی آن به مرور نیست.
 
